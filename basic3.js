@@ -1,0 +1,10 @@
+let name="Alok";
+console.log(typeof name);
+let age=35;
+console.log(typeof age);
+let ispast=false;
+console.log(typeof ispast);
+let phone=null;
+console.log(typeof phone);
+let aadhar=12342587854;
+console.log(typeof aadhar);
