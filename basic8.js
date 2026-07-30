@@ -1,10 +1,14 @@
-function display(){
-         console.log("display"); 
+let employe={
+    id:2026,
+    name:"Alok Das KT",
+    department:"IT",
 
-}
-display();
+};
+console.log(employe);
 
-const display1=function(){
-    console.log("welcome");
-}
-display1();
+let name="Alok Das";
+console.log(typeof name);
+
+let age=40;
+console.log(typeof age);
+
