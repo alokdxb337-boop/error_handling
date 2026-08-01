@@ -1,16 +1,24 @@
+//simple function
 function greet(){
-    console.log("WELCOME TO OOTY");
+    console.log("welcome to ooty");
 }
 greet();
 
-//parameterrised function
-function greet1(name){
+//function with value parametrised
+function greet(name){
     console.log(name);
 }
-greet1("Alok Das KT");
+greet("tidu");
 
+//function with return value parametrised
 function add(a,b){
     return a+b;
 }
-let result=add(20,50);
+let result=add(50,100);
 console.log(result);
+
+//function with return value
+function square(num,num){
+    return num*num;
+}
+console.log(square(10));
