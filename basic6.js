@@ -4,4 +4,4 @@ let employe={
     department:"QA",
 
 };
-console.log(employe);
+console.log(employe);cmd
