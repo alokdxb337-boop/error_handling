@@ -1,26 +1,31 @@
-/*let student1="Alok das";
-let student2="Anjju";
-let student3="tambu tidu";
-let students=["Alok das","Anjju","tambu tidu"];
-console.log(students[0]);
-console.log(students[1]);*/
-
-let fruits=["apple","orange","grape","pinapple"];
+let family1="Alok";
+let family2="Tambu";
+let family3="Tidu";
+let family4="Anjju";
+let family=["Alok","Tambu","Tidu","Anjju"];
+console.log(family[0]);
+console.log(family[3]);
+//array length
+let fruits=["apple","orange","grape","banana"];
 console.log(fruits.length);
-fruits.push("banana");
+//array add
+fruits.push("pinapple");
 console.log(fruits);
-fruits.pop("grape");
+//array remoove
+fruits.pop();
 console.log(fruits);
-fruits.unshift("kiwi");
+//array first element add
+fruits.unshift("mango");
 console.log(fruits);
-console.log(fruits.indexOf("grape"));
-console.log(fruits.indexOf("stobery"));
-
+//array first element removing
+fruits.shift("mango");
+console.log(fruits);
+//array index
+console.log(fruits.indexOf("orange"));
+console.log(fruits.indexOf("kiwi"));
+//array include true or false
 console.log(fruits.includes("apple"));
+console.log(fruits.includes("kiwi"));
 
-console.log(fruits.includes("berry"));
 
-let numers=[25,26,85,94];
-let result=numers.slice(1,4);
-console.log(result);
 
